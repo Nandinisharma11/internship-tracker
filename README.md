@@ -54,8 +54,6 @@ Manual checks (mark only what you have done):
 ## Known limitations
 No login (everyone shares one list), no pagination, no automated database or UI tests.
 
-## Screenshots
-TODO
 
 ## AI development experience
 The starting code was generated with Claude. I then used Code0 for these tasks:
